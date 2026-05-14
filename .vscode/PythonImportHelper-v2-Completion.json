@@ -1,0 +1,1603 @@
+[
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "getenv",
+        "importPath": "os",
+        "description": "os",
+        "isExtraImport": true,
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "glob",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "glob",
+        "description": "glob",
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "log_calls",
+        "importPath": "funlog",
+        "description": "funlog",
+        "isExtraImport": true,
+        "detail": "funlog",
+        "documentation": {}
+    },
+    {
+        "label": "get_console",
+        "importPath": "rich",
+        "description": "rich",
+        "isExtraImport": true,
+        "detail": "rich",
+        "documentation": {}
+    },
+    {
+        "label": "reconfigure",
+        "importPath": "rich",
+        "description": "rich",
+        "isExtraImport": true,
+        "detail": "rich",
+        "documentation": {}
+    },
+    {
+        "label": "print",
+        "importPath": "rich",
+        "description": "rich",
+        "isExtraImport": true,
+        "detail": "rich",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "genai",
+        "importPath": "google",
+        "description": "google",
+        "isExtraImport": true,
+        "detail": "google",
+        "documentation": {}
+    },
+    {
+        "label": "types",
+        "importPath": "google.genai",
+        "description": "google.genai",
+        "isExtraImport": true,
+        "detail": "google.genai",
+        "documentation": {}
+    },
+    {
+        "label": "ServerError",
+        "importPath": "google.genai.errors",
+        "description": "google.genai.errors",
+        "isExtraImport": true,
+        "detail": "google.genai.errors",
+        "documentation": {}
+    },
+    {
+        "label": "plotly.express",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "plotly.express",
+        "description": "plotly.express",
+        "detail": "plotly.express",
+        "documentation": {}
+    },
+    {
+        "label": "Instant",
+        "importPath": "whenever",
+        "description": "whenever",
+        "isExtraImport": true,
+        "detail": "whenever",
+        "documentation": {}
+    },
+    {
+        "label": "database",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "database",
+        "description": "database",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseManager",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseManager",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseManager",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseManager",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "TracebackType",
+        "importPath": "types",
+        "description": "types",
+        "isExtraImport": true,
+        "detail": "types",
+        "documentation": {}
+    },
+    {
+        "label": "final",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "final",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "override",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "duckdb",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "duckdb",
+        "description": "duckdb",
+        "detail": "duckdb",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "loguru",
+        "description": "loguru",
+        "isExtraImport": true,
+        "detail": "loguru",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "CREATE_TABLE",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_NAME",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "GET_DATA",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "INSERT_DATA",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "build_articles_query",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "BATCH_SIZE",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_UTILS",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "HEADER",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "SENTIMENT_MODEL_NAME",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "relativedelta",
+        "importPath": "dateutil.relativedelta",
+        "description": "dateutil.relativedelta",
+        "isExtraImport": true,
+        "detail": "dateutil.relativedelta",
+        "documentation": {}
+    },
+    {
+        "label": "relativedelta",
+        "importPath": "dateutil.relativedelta",
+        "description": "dateutil.relativedelta",
+        "isExtraImport": true,
+        "detail": "dateutil.relativedelta",
+        "documentation": {}
+    },
+    {
+        "label": "relativedelta",
+        "importPath": "dateutil.relativedelta",
+        "description": "dateutil.relativedelta",
+        "isExtraImport": true,
+        "detail": "dateutil.relativedelta",
+        "documentation": {}
+    },
+    {
+        "label": "relativedelta",
+        "importPath": "dateutil.relativedelta",
+        "description": "dateutil.relativedelta",
+        "isExtraImport": true,
+        "detail": "dateutil.relativedelta",
+        "documentation": {}
+    },
+    {
+        "label": "GoogleNews",
+        "importPath": "GoogleNews",
+        "description": "GoogleNews",
+        "isExtraImport": true,
+        "detail": "GoogleNews",
+        "documentation": {}
+    },
+    {
+        "label": "DDGS",
+        "importPath": "duckduckgo_search",
+        "description": "duckduckgo_search",
+        "isExtraImport": true,
+        "detail": "duckduckgo_search",
+        "documentation": {}
+    },
+    {
+        "label": "DDGS",
+        "importPath": "duckduckgo_search",
+        "description": "duckduckgo_search",
+        "isExtraImport": true,
+        "detail": "duckduckgo_search",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "urllib.parse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "feedparser",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "feedparser",
+        "description": "feedparser",
+        "detail": "feedparser",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "multiprocessing",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "multiprocessing",
+        "description": "multiprocessing",
+        "detail": "multiprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "tqdm",
+        "importPath": "tqdm",
+        "description": "tqdm",
+        "isExtraImport": true,
+        "detail": "tqdm",
+        "documentation": {}
+    },
+    {
+        "label": "tqdm",
+        "importPath": "tqdm",
+        "description": "tqdm",
+        "isExtraImport": true,
+        "detail": "tqdm",
+        "documentation": {}
+    },
+    {
+        "label": "tqdm",
+        "importPath": "tqdm",
+        "description": "tqdm",
+        "isExtraImport": true,
+        "detail": "tqdm",
+        "documentation": {}
+    },
+    {
+        "label": "utils",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "utils",
+        "description": "utils",
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "get_webpage_content",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "parse_date",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "TickerNewsObject",
+        "importPath": "news_fetcher",
+        "description": "news_fetcher",
+        "isExtraImport": true,
+        "detail": "news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "BeautifulSoup",
+        "importPath": "bs4",
+        "description": "bs4",
+        "isExtraImport": true,
+        "detail": "bs4",
+        "documentation": {}
+    },
+    {
+        "label": "Tag",
+        "importPath": "bs4",
+        "description": "bs4",
+        "isExtraImport": true,
+        "detail": "bs4",
+        "documentation": {}
+    },
+    {
+        "label": "BeautifulSoup",
+        "importPath": "bs4",
+        "description": "bs4",
+        "isExtraImport": true,
+        "detail": "bs4",
+        "documentation": {}
+    },
+    {
+        "label": "BertForSequenceClassification",
+        "importPath": "transformers.models.bert",
+        "description": "transformers.models.bert",
+        "isExtraImport": true,
+        "detail": "transformers.models.bert",
+        "documentation": {}
+    },
+    {
+        "label": "BertTokenizer",
+        "importPath": "transformers.models.bert",
+        "description": "transformers.models.bert",
+        "isExtraImport": true,
+        "detail": "transformers.models.bert",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "importPath": "transformers.pipelines",
+        "description": "transformers.pipelines",
+        "isExtraImport": true,
+        "detail": "transformers.pipelines",
+        "documentation": {}
+    },
+    {
+        "label": "torch",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch",
+        "description": "torch",
+        "detail": "torch",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "AutoTokenizer",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "AutoModelForSequenceClassification",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "importPath": "curl_cffi",
+        "description": "curl_cffi",
+        "isExtraImport": true,
+        "detail": "curl_cffi",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "importPath": "curl_cffi",
+        "description": "curl_cffi",
+        "isExtraImport": true,
+        "detail": "curl_cffi",
+        "documentation": {}
+    },
+    {
+        "label": "httpx",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "httpx",
+        "description": "httpx",
+        "detail": "httpx",
+        "documentation": {}
+    },
+    {
+        "label": "NSE",
+        "importPath": "nse",
+        "description": "nse",
+        "isExtraImport": true,
+        "detail": "nse",
+        "documentation": {}
+    },
+    {
+        "label": "atexit",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "atexit",
+        "description": "atexit",
+        "detail": "atexit",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "tempfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tempfile",
+        "description": "tempfile",
+        "detail": "tempfile",
+        "documentation": {}
+    },
+    {
+        "label": "pytest",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pytest",
+        "description": "pytest",
+        "detail": "pytest",
+        "documentation": {}
+    },
+    {
+        "label": "clean_currency",
+        "kind": 2,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "def clean_currency(series):\n    \"\"\"Cleans currency strings to floats.\"\"\"\n    return pd.to_numeric(series.astype(str).str.replace('₹', '').str.replace('$', '').str.replace(',', '').str.replace('%', ''), errors='coerce')\ndef get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"\n    # Pattern is {TICKER}_QUARTER_{TYPE}_FROM_PERPLEXITY.csv\n    # Ticker includes suffixes like .NS, .BO if present in filename\n    return {\n        'income': os.path.join(BASE_DIR, f\"{ticker}_QUARTER_INCOME_STATEMENT_FROM_PERPLEXITY.csv\"),\n        'balance': os.path.join(BASE_DIR, f\"{ticker}_QUARTER_BALANCE_SHEET_FROM_PERPLEXITY.csv\"),",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "get_files_for_ticker",
+        "kind": 2,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "def get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"\n    # Pattern is {TICKER}_QUARTER_{TYPE}_FROM_PERPLEXITY.csv\n    # Ticker includes suffixes like .NS, .BO if present in filename\n    return {\n        'income': os.path.join(BASE_DIR, f\"{ticker}_QUARTER_INCOME_STATEMENT_FROM_PERPLEXITY.csv\"),\n        'balance': os.path.join(BASE_DIR, f\"{ticker}_QUARTER_BALANCE_SHEET_FROM_PERPLEXITY.csv\"),\n        'stats': os.path.join(BASE_DIR, f\"{ticker}_QUARTER_KEY_STATS_FROM_PERPLEXITY.csv\")\n    }\ndef load_and_clean_df(filepath):",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "load_and_clean_df",
+        "kind": 2,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "def load_and_clean_df(filepath):\n    \"\"\"Loads CSV, transposes (dates as index), and cleans numeric columns.\"\"\"\n    if not os.path.exists(filepath):\n        print(f\"File not found: {filepath}\")\n        return None\n    df = pd.read_csv(filepath, index_col=0)\n    df = df.T # Dates become rows\n    # Clean column names\n    df.columns = df.columns.str.strip()\n    # Handle duplicate columns by keeping the first occurrence",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "process_ticker",
+        "kind": 2,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "def process_ticker(ticker):\n    print(f\"Processing {ticker}...\")\n    files = get_files_for_ticker(ticker)\n    # Load DataFrames\n    income_df = load_and_clean_df(files['income'])\n    balance_df = load_and_clean_df(files['balance'])\n    stats_df = load_and_clean_df(files['stats'])\n    if income_df is None or balance_df is None or stats_df is None:\n        print(f\"Skipping {ticker} due to missing files.\")\n        return",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "def main():\n    # Ensure output directories exist\n    if not os.path.exists(QUARTERLY_DIR):\n        os.makedirs(QUARTERLY_DIR)\n    if not os.path.exists(DAILY_DIR):\n        os.makedirs(DAILY_DIR)\n    # Identify tickers by looking for _INCOME_STATEMENT files\n    # Pattern: {TICKER}_QUARTER_INCOME_STATEMENT...\n    pattern = os.path.join(BASE_DIR, \"*_QUARTER_INCOME_STATEMENT_FROM_PERPLEXITY.csv\")\n    files = glob.glob(pattern)",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "BASE_DIR = r\"c:\\Users\\Dell\\Desktop\\DA6701\\ass2\\fundamentals\\data\"\nQUARTERLY_DIR = os.path.join(BASE_DIR, \"quarterly_metrics\")\nDAILY_DIR = os.path.join(BASE_DIR, \"daily_merged\")\nOUTPUT_SUFFIX = \"_DERIVED_METRICS.csv\"\nDAILY_SUFFIX = \"_DAILY.csv\"\ndef clean_currency(series):\n    \"\"\"Cleans currency strings to floats.\"\"\"\n    return pd.to_numeric(series.astype(str).str.replace('₹', '').str.replace('$', '').str.replace(',', '').str.replace('%', ''), errors='coerce')\ndef get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "QUARTERLY_DIR",
+        "kind": 5,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "QUARTERLY_DIR = os.path.join(BASE_DIR, \"quarterly_metrics\")\nDAILY_DIR = os.path.join(BASE_DIR, \"daily_merged\")\nOUTPUT_SUFFIX = \"_DERIVED_METRICS.csv\"\nDAILY_SUFFIX = \"_DAILY.csv\"\ndef clean_currency(series):\n    \"\"\"Cleans currency strings to floats.\"\"\"\n    return pd.to_numeric(series.astype(str).str.replace('₹', '').str.replace('$', '').str.replace(',', '').str.replace('%', ''), errors='coerce')\ndef get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"\n    # Pattern is {TICKER}_QUARTER_{TYPE}_FROM_PERPLEXITY.csv",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "DAILY_DIR",
+        "kind": 5,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "DAILY_DIR = os.path.join(BASE_DIR, \"daily_merged\")\nOUTPUT_SUFFIX = \"_DERIVED_METRICS.csv\"\nDAILY_SUFFIX = \"_DAILY.csv\"\ndef clean_currency(series):\n    \"\"\"Cleans currency strings to floats.\"\"\"\n    return pd.to_numeric(series.astype(str).str.replace('₹', '').str.replace('$', '').str.replace(',', '').str.replace('%', ''), errors='coerce')\ndef get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"\n    # Pattern is {TICKER}_QUARTER_{TYPE}_FROM_PERPLEXITY.csv\n    # Ticker includes suffixes like .NS, .BO if present in filename",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "OUTPUT_SUFFIX",
+        "kind": 5,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "OUTPUT_SUFFIX = \"_DERIVED_METRICS.csv\"\nDAILY_SUFFIX = \"_DAILY.csv\"\ndef clean_currency(series):\n    \"\"\"Cleans currency strings to floats.\"\"\"\n    return pd.to_numeric(series.astype(str).str.replace('₹', '').str.replace('$', '').str.replace(',', '').str.replace('%', ''), errors='coerce')\ndef get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"\n    # Pattern is {TICKER}_QUARTER_{TYPE}_FROM_PERPLEXITY.csv\n    # Ticker includes suffixes like .NS, .BO if present in filename\n    return {",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "DAILY_SUFFIX",
+        "kind": 5,
+        "importPath": "fundamentals.process_financials",
+        "description": "fundamentals.process_financials",
+        "peekOfCode": "DAILY_SUFFIX = \"_DAILY.csv\"\ndef clean_currency(series):\n    \"\"\"Cleans currency strings to floats.\"\"\"\n    return pd.to_numeric(series.astype(str).str.replace('₹', '').str.replace('$', '').str.replace(',', '').str.replace('%', ''), errors='coerce')\ndef get_files_for_ticker(ticker):\n    \"\"\"Finds the three required files for a ticker.\"\"\"\n    # Pattern is {TICKER}_QUARTER_{TYPE}_FROM_PERPLEXITY.csv\n    # Ticker includes suffixes like .NS, .BO if present in filename\n    return {\n        'income': os.path.join(BASE_DIR, f\"{ticker}_QUARTER_INCOME_STATEMENT_FROM_PERPLEXITY.csv\"),",
+        "detail": "fundamentals.process_financials",
+        "documentation": {}
+    },
+    {
+        "label": "load_and_clean",
+        "kind": 2,
+        "importPath": "fundamentals.verify_data",
+        "description": "fundamentals.verify_data",
+        "peekOfCode": "def load_and_clean(filepath):\n    # Read CSV, transposing so dates are index\n    df = pd.read_csv(filepath, index_col=0)\n    # Clean currency symbols and commas\n    # Transpose first to get dates as rows\n    df = df.T\n    # Strip any potential whitespace from column names\n    df.columns = df.columns.str.strip()\n    for col in df.columns:\n        # metrics often come as objects due to formatting",
+        "detail": "fundamentals.verify_data",
+        "documentation": {}
+    },
+    {
+        "label": "base_dir",
+        "kind": 5,
+        "importPath": "fundamentals.verify_data",
+        "description": "fundamentals.verify_data",
+        "peekOfCode": "base_dir = r\"c:\\Users\\Dell\\Desktop\\DA6701\\ass2\\fundamentals\"\nincome_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_INCOME_STATEMENT_FROM_PERPLEXITY.csv\")\nbalance_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_BALANCE_SHEET_FROM_PERPLEXITY.csv\")\nkey_stats_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_KEY_STATS_FROM_PERPLEXITY.csv\")\ndef load_and_clean(filepath):\n    # Read CSV, transposing so dates are index\n    df = pd.read_csv(filepath, index_col=0)\n    # Clean currency symbols and commas\n    # Transpose first to get dates as rows\n    df = df.T",
+        "detail": "fundamentals.verify_data",
+        "documentation": {}
+    },
+    {
+        "label": "income_file",
+        "kind": 5,
+        "importPath": "fundamentals.verify_data",
+        "description": "fundamentals.verify_data",
+        "peekOfCode": "income_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_INCOME_STATEMENT_FROM_PERPLEXITY.csv\")\nbalance_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_BALANCE_SHEET_FROM_PERPLEXITY.csv\")\nkey_stats_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_KEY_STATS_FROM_PERPLEXITY.csv\")\ndef load_and_clean(filepath):\n    # Read CSV, transposing so dates are index\n    df = pd.read_csv(filepath, index_col=0)\n    # Clean currency symbols and commas\n    # Transpose first to get dates as rows\n    df = df.T\n    # Strip any potential whitespace from column names",
+        "detail": "fundamentals.verify_data",
+        "documentation": {}
+    },
+    {
+        "label": "balance_file",
+        "kind": 5,
+        "importPath": "fundamentals.verify_data",
+        "description": "fundamentals.verify_data",
+        "peekOfCode": "balance_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_BALANCE_SHEET_FROM_PERPLEXITY.csv\")\nkey_stats_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_KEY_STATS_FROM_PERPLEXITY.csv\")\ndef load_and_clean(filepath):\n    # Read CSV, transposing so dates are index\n    df = pd.read_csv(filepath, index_col=0)\n    # Clean currency symbols and commas\n    # Transpose first to get dates as rows\n    df = df.T\n    # Strip any potential whitespace from column names\n    df.columns = df.columns.str.strip()",
+        "detail": "fundamentals.verify_data",
+        "documentation": {}
+    },
+    {
+        "label": "key_stats_file",
+        "kind": 5,
+        "importPath": "fundamentals.verify_data",
+        "description": "fundamentals.verify_data",
+        "peekOfCode": "key_stats_file = os.path.join(base_dir, \"RELIANCE.BO_QUARTER_KEY_STATS_FROM_PERPLEXITY.csv\")\ndef load_and_clean(filepath):\n    # Read CSV, transposing so dates are index\n    df = pd.read_csv(filepath, index_col=0)\n    # Clean currency symbols and commas\n    # Transpose first to get dates as rows\n    df = df.T\n    # Strip any potential whitespace from column names\n    df.columns = df.columns.str.strip()\n    for col in df.columns:",
+        "detail": "fundamentals.verify_data",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "peekOfCode": "def main():\n    rprint()\n    errcount = 0\n    errcount += run(\n        [\n            'uv',\n            'run',\n            'codespell',\n            '--write-changes',\n            *SRC_PATHS,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "documentation": {}
+    },
+    {
+        "label": "run",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "peekOfCode": "def run(cmd: list[str]) -> int:\n    rprint()\n    rprint(f'[bold green]>> {\" \".join(cmd)}[/bold green]')\n    errcount = 0\n    try:\n        subprocess.run(cmd, text=True, check=True)  # nosec B603\n    except KeyboardInterrupt:\n        rprint('[yellow]Keyboard interrupt - Cancelled[/yellow]')\n        errcount = 1\n    except subprocess.CalledProcessError as e:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "documentation": {}
+    },
+    {
+        "label": "SRC_PATHS",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "peekOfCode": "SRC_PATHS = ['tests', 'src']\nDOC_PATHS = ['docs', 'readme.md']\nreconfigure(\n    emoji=not get_console().options.legacy_windows\n)  # No emojis on legacy windows.\ndef main():\n    rprint()\n    errcount = 0\n    errcount += run(\n        [",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "documentation": {}
+    },
+    {
+        "label": "DOC_PATHS",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "peekOfCode": "DOC_PATHS = ['docs', 'readme.md']\nreconfigure(\n    emoji=not get_console().options.legacy_windows\n)  # No emojis on legacy windows.\ndef main():\n    rprint()\n    errcount = 0\n    errcount += run(\n        [\n            'uv',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.devtools.lint",
+        "documentation": {}
+    },
+    {
+        "label": "user_query_optimizer_agent",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "peekOfCode": "def user_query_optimizer_agent(query: str = ''):\n    client = genai.Client(\n        api_key=getenv('GEMINI_API_KEY'),\n    )\n    model = 'gemini-2.5-flash'\n    contents = types.Content(\n            role='user',\n            parts=[\n                types.Part.from_text(text=query or \"\"\"defense sector stocks with strong financial performance over the last 5 years.\"\"\"),\n            ],",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "documentation": {}
+    },
+    {
+        "label": "google_search_agent",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "peekOfCode": "def google_search_agent(query: str = ''):\n    pass\ndef structured_output_agent(query: str = ''):\n    pass\nif __name__ == '__main__':\n    query = input(\"Enter your query: \")\n    try:\n        user_query_optimizer_agent(query)\n    except ServerError:\n        print(\"Model is overloaded. Request will be retried.\")",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "documentation": {}
+    },
+    {
+        "label": "structured_output_agent",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "peekOfCode": "def structured_output_agent(query: str = ''):\n    pass\nif __name__ == '__main__':\n    query = input(\"Enter your query: \")\n    try:\n        user_query_optimizer_agent(query)\n    except ServerError:\n        print(\"Model is overloaded. Request will be retried.\")\n        time.sleep(5)\n        user_query_optimizer_agent(query)",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.service.llm_agent",
+        "documentation": {}
+    },
+    {
+        "label": "build_articles_query",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "def build_articles_query(\n    has_sentiment: bool = True,\n    after_date: str | None = None,\n    latest: bool = True,\n    limit: int = 20,\n) -> tuple[str, list]:\n    \"\"\"\n    Build dynamic query for articles with filters and parameters.\n    Returns:\n        tuple: (query_string, parameters_list)",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))\n# Sentiment Analysis Configuration\nSENTIMENT_MODEL_NAME = 'yiyanghkust/finbert-tone'\nBATCH_SIZE = 8\n# Web Scraping Configuration\nHEADER: dict[str, str] = {\n    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',\n    'Accept': 'application/json',\n    'Accept-Language': 'en-US,en;q=0.9',\n    'Accept-Encoding': 'gzip, deflate, br',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "SENTIMENT_MODEL_NAME",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "SENTIMENT_MODEL_NAME = 'yiyanghkust/finbert-tone'\nBATCH_SIZE = 8\n# Web Scraping Configuration\nHEADER: dict[str, str] = {\n    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',\n    'Accept': 'application/json',\n    'Accept-Language': 'en-US,en;q=0.9',\n    'Accept-Encoding': 'gzip, deflate, br',\n    'Connection': 'keep-alive',\n    'Referer': 'https://www.google.com/',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "BATCH_SIZE",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "BATCH_SIZE = 8\n# Web Scraping Configuration\nHEADER: dict[str, str] = {\n    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',\n    'Accept': 'application/json',\n    'Accept-Language': 'en-US,en;q=0.9',\n    'Accept-Encoding': 'gzip, deflate, br',\n    'Connection': 'keep-alive',\n    'Referer': 'https://www.google.com/',\n    'DNT': '1',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "DB_PATH = os.path.join(BASE_DIR, 'database')\nDB_NAME = 'ticker_data.db'\n# SQL Queries\nCREATE_TABLE = {\n    'article_data': \"\"\"\n        CREATE TABLE IF NOT EXISTS article_data (\n            ticker TEXT NOT NULL,\n            headline TEXT NOT NULL,\n            date_posted TEXT NOT NULL,\n            source TEXT,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_NAME",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "DB_NAME = 'ticker_data.db'\n# SQL Queries\nCREATE_TABLE = {\n    'article_data': \"\"\"\n        CREATE TABLE IF NOT EXISTS article_data (\n            ticker TEXT NOT NULL,\n            headline TEXT NOT NULL,\n            date_posted TEXT NOT NULL,\n            source TEXT,\n            article_link TEXT,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "CREATE_TABLE",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "CREATE_TABLE = {\n    'article_data': \"\"\"\n        CREATE TABLE IF NOT EXISTS article_data (\n            ticker TEXT NOT NULL,\n            headline TEXT NOT NULL,\n            date_posted TEXT NOT NULL,\n            source TEXT,\n            article_link TEXT,\n            negative_sentiment FLOAT DEFAULT NULL,\n            positive_sentiment FLOAT DEFAULT NULL,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "CREATE_INDEX",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "CREATE_INDEX = {}\nINSERT_DATA = {\n    'article_data_with_sentiment': \"\"\"\n        INSERT OR REPLACE INTO article_data (\n            ticker, headline, date_posted, source, article_link,\n            neutral_sentiment, negative_sentiment, positive_sentiment, compound_sentiment, created_at\n        )\n        SELECT\n            ticker, headline, date_posted, source, article_link,\n            Neutral, Negative, Positive, compound, CURRENT_TIMESTAMP",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "INSERT_DATA",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "INSERT_DATA = {\n    'article_data_with_sentiment': \"\"\"\n        INSERT OR REPLACE INTO article_data (\n            ticker, headline, date_posted, source, article_link,\n            neutral_sentiment, negative_sentiment, positive_sentiment, compound_sentiment, created_at\n        )\n        SELECT\n            ticker, headline, date_posted, source, article_link,\n            Neutral, Negative, Positive, compound, CURRENT_TIMESTAMP\n        FROM articles_df;",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "GET_DATA",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "GET_DATA = {\n    'ticker_meta': \"\"\"\n        SELECT * FROM ticker_meta\n    \"\"\",\n    'index_constituents': \"\"\"\n        SELECT ticker FROM indices_constituents WHERE {} = true\n    \"\"\",\n    'articles_base': \"\"\"\n        SELECT * FROM article_data WHERE 1=1\n    \"\"\",",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_UTILS",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "peekOfCode": "DB_UTILS = {\n    'query_duplicates': \"\"\"\n        with duplicates_cte as (\n        select\n        ROW_NUMBER() OVER (\n            partition by ticker, headline order by created_at asc\n        ) as rn,\n        ticker,\n        headline,\n        date_posted,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "db_manager",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "db_manager = DatabaseManager()\n# Get data from database\narticle_data = db_manager.get_articles()\nticker_metadata = db_manager.get_ticker_metadata()\n# aggregate article scores by ticker name\nticker_scores = (\n    article_data.loc[\n        :,\n        [\n            'ticker',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "article_data",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "article_data = db_manager.get_articles()\nticker_metadata = db_manager.get_ticker_metadata()\n# aggregate article scores by ticker name\nticker_scores = (\n    article_data.loc[\n        :,\n        [\n            'ticker',\n            'neutral_sentiment',\n            'positive_sentiment',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "ticker_metadata",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "ticker_metadata = db_manager.get_ticker_metadata()\n# aggregate article scores by ticker name\nticker_scores = (\n    article_data.loc[\n        :,\n        [\n            'ticker',\n            'neutral_sentiment',\n            'positive_sentiment',\n            'negative_sentiment',",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "ticker_scores",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "ticker_scores = (\n    article_data.loc[\n        :,\n        [\n            'ticker',\n            'neutral_sentiment',\n            'positive_sentiment',\n            'negative_sentiment',\n            'compound_sentiment',\n        ],",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "final_df",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "final_df = pd.merge(ticker_metadata, ticker_scores, on='ticker', how='inner')\nfinal_df.rename(\n    columns={\n        'mCap': 'Market Cap (Billion Rs)',\n        'compound_sentiment': 'Sentiment Score',\n        'neutral_sentiment': 'Neutral',\n        'positive_sentiment': 'Positive',\n        'negative_sentiment': 'Negative',\n    },\n    inplace=True,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "fig",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "fig = px.treemap(\n    final_df,\n    path=[px.Constant('Nifty 500'), 'sector', 'industry', 'ticker'],\n    values='Market Cap (Billion Rs)',\n    color='Sentiment Score',\n    hover_data=['companyName', 'Negative', 'Neutral', 'Positive', 'Sentiment Score'],\n    color_continuous_scale=['#FF0000', '#000000', '#00FF00'],\n    color_continuous_midpoint=0,\n)\nfig.data[0].customdata = final_df[",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "fig.data[0].customdata",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "fig.data[0].customdata = final_df[\n    ['companyName', 'Negative', 'Neutral', 'Positive', 'Sentiment Score']\n]\nfig.data[0].texttemplate = '%{label}<br>%{customdata[4]}'\nfig.update_traces(textposition='middle center')\nfig.update_layout(margin=dict(t=30, l=10, r=10, b=10), font_size=20)\n# Get current date, time and timezone to print to the html page\nnow = Instant.now().to_tz('Asia/Kolkata')\ndatetime_now = now.py_datetime().strftime('%d/%m/%Y %H:%M:%S')\n# Generate HTML File with Updated Time and Treemap",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "fig.data[0].texttemplate",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "fig.data[0].texttemplate = '%{label}<br>%{customdata[4]}'\nfig.update_traces(textposition='middle center')\nfig.update_layout(margin=dict(t=30, l=10, r=10, b=10), font_size=20)\n# Get current date, time and timezone to print to the html page\nnow = Instant.now().to_tz('Asia/Kolkata')\ndatetime_now = now.py_datetime().strftime('%d/%m/%Y %H:%M:%S')\n# Generate HTML File with Updated Time and Treemap\nprint('Writing HTML')\nwith open('../NIFTY_500_live_sentiment.html', 'a') as f:\n    f.truncate(0)  # clear file if something is already written on it",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "now",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "now = Instant.now().to_tz('Asia/Kolkata')\ndatetime_now = now.py_datetime().strftime('%d/%m/%Y %H:%M:%S')\n# Generate HTML File with Updated Time and Treemap\nprint('Writing HTML')\nwith open('../NIFTY_500_live_sentiment.html', 'a') as f:\n    f.truncate(0)  # clear file if something is already written on it\n    title = '<h1>NIFTY 500 Stock Sentiment Dashboard</h1>'\n    updated = f'<h2>Last updated: {datetime_now} (Timezone: {now.tz})</h2>'\n    description = 'This dashboard is updated at 17:30 IST Every Day with sentiment analysis performed on latest scraped news headlines.<br><br>'\n    f.write(title + updated + description)",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "datetime_now",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "peekOfCode": "datetime_now = now.py_datetime().strftime('%d/%m/%Y %H:%M:%S')\n# Generate HTML File with Updated Time and Treemap\nprint('Writing HTML')\nwith open('../NIFTY_500_live_sentiment.html', 'a') as f:\n    f.truncate(0)  # clear file if something is already written on it\n    title = '<h1>NIFTY 500 Stock Sentiment Dashboard</h1>'\n    updated = f'<h2>Last updated: {datetime_now} (Timezone: {now.tz})</h2>'\n    description = 'This dashboard is updated at 17:30 IST Every Day with sentiment analysis performed on latest scraped news headlines.<br><br>'\n    f.write(title + updated + description)\n    f.write(",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.dashboard-generation",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseConnection",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "peekOfCode": "class DatabaseConnection:\n    \"\"\"\n    A context manager class for DuckDB database connections.\n    \"\"\"\n    def __init__(self, db_path: str) -> None:\n        \"\"\"\n        Initialize the database connection context manager.\n        Args:\n            db_path: Path to the DuckDB database file\n        \"\"\"",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseManager",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "peekOfCode": "class DatabaseManager:\n    \"\"\"\n    A class to handle database operations.\n    \"\"\"\n    def __init__(self, db_path: str = ''):\n        \"\"\"Initialize the database manager with the database path.\"\"\"\n        if not db_path:\n            # Construct path relative to this file's directory\n            self.db_path = os.path.join(DB_PATH, DB_NAME)\n        else:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "peekOfCode": "DB_PATH = os.path.join(BASE_DIR, 'database')\nclass DatabaseConnection:\n    \"\"\"\n    A context manager class for DuckDB database connections.\n    \"\"\"\n    def __init__(self, db_path: str) -> None:\n        \"\"\"\n        Initialize the database connection context manager.\n        Args:\n            db_path: Path to the DuckDB database file",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.database",
+        "documentation": {}
+    },
+    {
+        "label": "HistoricalNewsFetcher",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher",
+        "peekOfCode": "class HistoricalNewsFetcher:\n    def __init__(self):\n        self.googlenews = GoogleNews(lang='en', region='IN')\n        self.all_articles = []\n    def get_historical_news(self, ticker: str, start_date: datetime, end_date: datetime) -> list[dict]:\n        \"\"\"\n        Fetch news for a specific ticker within a date range using GoogleNews library.\n        \"\"\"\n        current_date = start_date\n        while current_date <= end_date:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher",
+        "peekOfCode": "def main():\n    fetcher = HistoricalNewsFetcher()\n    tickers = ['RELIANCE', 'HDFCBANK', 'INFY', 'TAMO', 'BHARTIARTL', 'HUL']\n    # 2020 to 2025\n    start_date = datetime(2020, 1, 1)\n    end_date = datetime(2025, 12, 31)\n    for ticker in tickers:\n        logger.info(f'Starting fetch for {ticker}...')\n        fetcher.get_historical_news(ticker, start_date, end_date)\n        # Save intermediate results",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "HistoricalNewsFetcherDDG",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_ddg",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_ddg",
+        "peekOfCode": "class HistoricalNewsFetcherDDG:\n    def __init__(self):\n        self.all_articles = []\n        self.max_retries = 3\n    def get_historical_news(self, ticker: str, start_date: datetime, end_date: datetime) -> list[dict]:\n        \"\"\"\n        Fetch news for a specific ticker within a date range using DuckDuckGo text search.\n        We iterate month by month and use the query string to target the date.\n        \"\"\"\n        current_date = start_date",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_ddg",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_ddg",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_ddg",
+        "peekOfCode": "def main():\n    fetcher = HistoricalNewsFetcherDDG()\n    tickers = ['RELIANCE', 'HDFCBANK', 'INFY', 'TAMO', 'BHARTIARTL', 'HUL']\n    # 2020 to 2025\n    start_date = datetime(2020, 1, 1)\n    end_date = datetime(2025, 12, 31)\n    for ticker in tickers:\n        logger.info(f'Starting fetch for {ticker}...')\n        fetcher.get_historical_news(ticker, start_date, end_date)\n        # Save intermediate results",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_ddg",
+        "documentation": {}
+    },
+    {
+        "label": "HistoricalNewsFetcherRSS",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_rss",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_rss",
+        "peekOfCode": "class HistoricalNewsFetcherRSS:\n    def __init__(self):\n        self.all_articles = []\n        self.max_retries = 3\n    def get_historical_news(self, ticker: str, start_date: datetime, end_date: datetime, query_term: str = None) -> list[dict]:\n        \"\"\"\n        Fetch news for a specific ticker within a date range using Google News RSS.\n        \"\"\"\n        current_date = start_date\n        search_target = query_term if query_term else ticker",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_rss",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_rss",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_rss",
+        "peekOfCode": "def main():\n    start_date = datetime(2020, 1, 1)\n    end_date = datetime(2025, 12, 31)\n    # ─── Multiple queries per ticker ───────────────────────────────────────────\n    # More queries = more coverage. Results are merged & deduplicated by headline.\n    TICKER_QUERIES = {\n        'RELIANCE':   ['Reliance Industries', 'RIL stock NSE', 'Reliance Jio'], \n        'HDFCBANK':   ['HDFC Bank', 'HDFC Bank NSE India', 'HDFC Bank stock'],\n        'INFY':       ['Infosys', 'Infosys NSE', 'INFY stock India', 'Infosys IT India'],\n        'BHARTIARTL': ['Bharti Airtel', 'Airtel India', 'Airtel NSE stock', 'Bhartiartl telecom'],",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.historical_news_fetcher_rss",
+        "documentation": {}
+    },
+    {
+        "label": "worker_collect_news",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "peekOfCode": "def worker_collect_news(ticker_obj: TickerNewsObject) -> list[dict[str, str]]:\n    \"\"\"Collects news for a ticker object.\"\"\"\n    try:\n        news: list[dict[str, str]] = ticker_obj.collect_news()\n        return news\n    except Exception as e:\n        logger.error(f'Error collecting news for {ticker_obj.ticker}: {e}')\n        return []  # Return empty list on error\ndef get_news(universe: str, multiprocess: bool) -> None:\n    \"\"\"",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_news",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "peekOfCode": "def get_news(universe: str, multiprocess: bool) -> None:\n    \"\"\"\n    Collect the news articles for a given universe of tickers and store them in the database.\n    \"\"\"\n    dbm = DatabaseManager()\n    # Fetch the tickers\n    tickers_df: pd.Series[str] = dbm.get_index_constituents(universe).loc[:, 'ticker']\n    ticker_objs: list[TickerNewsObject] = [\n        TickerNewsObject(ticker) for ticker in tickers_df\n    ]",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "compute_and_update_sentiment",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "peekOfCode": "def compute_and_update_sentiment(n: int = 200):\n    \"\"\"\n    Fetch the latest N articles without sentiment scores from the database and compute their sentiment scores.\n    Then, update the database with the computed sentiment scores.\n    \"\"\"\n    # get 200 latest articles without sentiment score from the database\n    dbm: DatabaseManager = DatabaseManager()\n    articles_df: pd.DataFrame = dbm.get_articles(n=n, has_sentiment=False, latest=True)\n    if articles_df.empty:\n        logger.warning('No articles without sentiment scores found in the database.')",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "NewsSource",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "peekOfCode": "class NewsSource(ABC):\n    @abstractmethod\n    def get_articles(self, ticker: str) -> list[dict[str, str]]:\n        \"\"\"\n        make http request to the news source, parse the response, and return a list of articles\n        \"\"\"\n        pass\n@final\nclass GoogleFinanceSource(NewsSource):\n    def __init__(self):",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "GoogleFinanceSource",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "peekOfCode": "class GoogleFinanceSource(NewsSource):\n    def __init__(self):\n        self.base_url: str = 'https://www.google.com/finance/quote'\n        self.articles: list[dict[str, str]] = []\n        self.article_selector: str = 'div.z4rs2b'\n        self.headline_selector: str = 'div.Yfwt5'\n        self.date_selector: str = 'div.Adak'\n        self.source_selector: str = 'div.sfyJob'\n        self.link_selector: str = 'a'\n    @override",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "YahooFinanceSource",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "peekOfCode": "class YahooFinanceSource(NewsSource):\n    def __init__(self):\n        self.base_url = 'https://finance.yahoo.com/quote'\n        self.articles: list[dict[str, str]] = []\n        self.article_selector: str = 'li.stream-item.story-item.yf-1drgw5l'\n        self.headline_selector: str = 'a h3'\n        self.footer_selector: str = 'div.publishing.yf-1weyqlp'\n        self.link_selector: str = 'a'\n    @override\n    def get_articles(self, ticker: str) -> list[dict[str, str]]:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "FinologySource",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "peekOfCode": "class FinologySource(NewsSource):\n    def __init__(self):\n        self.base_url = 'https://ticker.finology.in/company'\n        self.articles: list[dict[str, str]] = []\n        self.article_selector: str = 'div#newsarticles a#btnDetails.newslink'\n        self.headline_selector: str = 'span'\n        self.date_selector: str = 'small'\n    @override\n    def get_articles(self, ticker: str) -> list[dict[str, str]]:\n        try:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "TickerNewsObject",
+        "kind": 6,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "peekOfCode": "class TickerNewsObject:\n    def __init__(self, ticker: str) -> None:\n        self.ticker: str = ticker\n        self.news_sources: dict[\n            str,\n            type[GoogleFinanceSource] | type[YahooFinanceSource] | type[FinologySource],\n        ] = {\n            'GoogleFinance': GoogleFinanceSource,\n            'YahooFinance': YahooFinanceSource,\n            'Finology': FinologySource,",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.news_fetcher",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_analysis_test",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_analysis_test",
+        "peekOfCode": "def main():\n    conn = db.DatabaseManager()\n    articles_df = conn.get_articles(has_sentiment=False, n=1000)\n    headlines = articles_df['headline'].to_list()\n    finbert_1 = BertForSequenceClassification.from_pretrained(\n        'yiyanghkust/finbert-tone',\n        num_labels=3,\n        use_safetensors=True,  # Use safe tensors\n    )\n    tokenizer_1 = BertTokenizer.from_pretrained('yiyanghkust/finbert-tone')",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_analysis_test",
+        "documentation": {}
+    },
+    {
+        "label": "load_pipeline",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "peekOfCode": "def load_pipeline(device: int):\n    \"\"\"Load FinBERT sentiment pipeline on the specified device.\"\"\"\n    logger.info(f\"Loading FinBERT model '{MODEL_NAME}' ...\")\n    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)\n    model     = AutoModelForSequenceClassification.from_pretrained(MODEL_NAME)\n    nlp = pipeline(\n        \"text-classification\",\n        model=model,\n        tokenizer=tokenizer,\n        device=device,          # 0 = first GPU, -1 = CPU",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "documentation": {}
+    },
+    {
+        "label": "scores_from_output",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "peekOfCode": "def scores_from_output(result: list[dict]) -> tuple[float, str]:\n    \"\"\"\n    Convert FinBERT pipeline output (list of label/score dicts) into:\n      - compound  : positive_prob - negative_prob  (float, -1 to +1)\n      - label     : argmax label string\n    \"\"\"\n    score_map = {d[\"label\"].lower(): d[\"score\"] for d in result}\n    pos = score_map.get(\"positive\", 0.0)\n    neg = score_map.get(\"negative\", 0.0)\n    compound = round(pos - neg, 6)",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "documentation": {}
+    },
+    {
+        "label": "run_sentiment",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "peekOfCode": "def run_sentiment(df: pd.DataFrame, nlp, start_idx: int = 0) -> pd.DataFrame:\n    \"\"\"Score all headlines in df starting from start_idx. Returns full df.\"\"\"\n    headlines = df[\"Headline\"].tolist()\n    total = len(headlines)\n    compounds = [None] * total\n    labels    = [None] * total\n    # Fill already-done rows if resuming\n    if start_idx > 0:\n        compounds[:start_idx] = df[\"Sentiment_Score\"].tolist()[:start_idx]\n        labels[:start_idx]    = df[\"Sentiment_Label\"].tolist()[:start_idx]",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "documentation": {}
+    },
+    {
+        "label": "find_resume_point",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "peekOfCode": "def find_resume_point(df: pd.DataFrame) -> int:\n    \"\"\"Return index of first row without a sentiment score (for resuming).\"\"\"\n    if \"Sentiment_Score\" not in df.columns:\n        return 0\n    null_mask = df[\"Sentiment_Score\"].isnull()\n    if null_mask.any():\n        return int(null_mask.idxmax())\n    return len(df)  # all done\ndef main():\n    # ── Device setup ──────────────────────────────────────────────────────────",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "peekOfCode": "def main():\n    # ── Device setup ──────────────────────────────────────────────────────────\n    if torch.cuda.is_available():\n        device = 0\n        gpu_name = torch.cuda.get_device_name(0)\n        logger.info(f\"GPU detected: {gpu_name} — using CUDA\")\n    else:\n        device = -1\n        logger.warning(\"No GPU found — using CPU (will be slow)\")\n    # ── Load data ─────────────────────────────────────────────────────────────",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "documentation": {}
+    },
+    {
+        "label": "CHECKPOINT_EVERY",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "peekOfCode": "CHECKPOINT_EVERY = 2000        # save progress every N rows\nMAX_LENGTH       = 512         # FinBERT token limit\n# ─────────────────────────────────────────────────────────────────────────────\ndef load_pipeline(device: int):\n    \"\"\"Load FinBERT sentiment pipeline on the specified device.\"\"\"\n    logger.info(f\"Loading FinBERT model '{MODEL_NAME}' ...\")\n    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)\n    model     = AutoModelForSequenceClassification.from_pretrained(MODEL_NAME)\n    nlp = pipeline(\n        \"text-classification\",",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.sentiment_scorer",
+        "documentation": {}
+    },
+    {
+        "label": "test_ddg",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.test_ddg",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.test_ddg",
+        "peekOfCode": "def test_ddg():\n    with DDGS() as ddgs:\n        query = \"RELIANCE stock news\"\n        print(f\"Searching for: {query} (trying to simulate 2020)\")\n        # There is no direct date range param in the library's news() function usually,\n        # but let's try to see what we get with 'w' or 'm' or just relevance.\n        # We can try to add the year to the query\n        results = ddgs.news(keywords=\"RELIANCE stock news\", max_results=10)\n        print(f\"Found {len(results)} results (recent):\")\n        for r in results[:3]:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.test_ddg",
+        "documentation": {}
+    },
+    {
+        "label": "test_rss",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.test_rss",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.test_rss",
+        "peekOfCode": "def test_rss():\n    # Google News RSS Search\n    # Query: RELIANCE stock after:2020-01-01 before:2020-02-01\n    query = \"RELIANCE stock after:2020-01-01 before:2020-02-01\"\n    url = f\"https://news.google.com/rss/search?q={query}&hl=en-IN&gl=IN&ceid=IN:en\"\n    print(f\"Fetching RSS: {url}\")\n    try:\n        response = requests.get(url, timeout=10)\n        print(f\"Status Code: {response.status_code}\")\n        if response.status_code == 200:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.test_rss",
+        "documentation": {}
+    },
+    {
+        "label": "get_webpage_content",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.test_selectors",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.test_selectors",
+        "peekOfCode": "def get_webpage_content(url):\n    try:\n        response = requests.get(url, impersonate='chrome')\n        if response.status_code == 200:\n            return response.text\n        else:\n            print(f\"Status code: {response.status_code}\")\n            return None\n    except Exception as e:\n        print(f\"Error: {e}\")",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.test_selectors",
+        "documentation": {}
+    },
+    {
+        "label": "test_google_news_selector",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.test_selectors",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.test_selectors",
+        "peekOfCode": "def test_google_news_selector():\n    ticker = \"RELIANCE\"\n    # Search for news from Jan 1-7, 2024\n    url = \"https://www.google.com/search?q=RELIANCE+stock+news&tbm=nws&tbs=cdr:1,cd_min:1/1/2024,cd_max:1/7/2024\"\n    print(f\"Fetching {url}...\")\n    content = get_webpage_content(url)\n    if not content:\n        print(\"Failed to fetch content\")\n        return\n    soup = BeautifulSoup(content, 'html.parser')",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.test_selectors",
+        "documentation": {}
+    },
+    {
+        "label": "get_webpage_content",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "peekOfCode": "def get_webpage_content(\n    url: str,\n    custom_header: bool = True,\n    impersonate: bool = False,\n    max_retries: int = 3,\n) -> str:\n    \"\"\"\n    Fetches the content of a webpage given its URL with exponential backoff for rate limiting.\n    Args:\n        url (str): The URL of the webpage to fetch.",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_metadata",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "peekOfCode": "def fetch_metadata(ticker: str):\n    \"\"\"\n    Fetches metadata for a given ticker.\n    Args:\n        ticker (str): The stock ticker symbol.\n    Returns:\n        list: A list containing metadata fields: [ticker, sector, industry, market_cap (in billions), company_name].\n              Returns None for fields if data is unavailable.\n    \"\"\"\n    # Fetch quote data from NSE",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "parse_date",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "peekOfCode": "def parse_date(\n    date_string: str, relative: bool = True, format: str | None = None\n) -> str:\n    \"\"\"google news contains date info in relative format. This method parses the relative date and turns into absolute dates.\n    Parameters\n    ----------\n    date_string : str\n        article date in relative terms\n    relative : bool\n        indicates if the date_string is in relative format",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "analyse_sentiment",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "peekOfCode": "def analyse_sentiment(headlines: list[str]) -> pd.DataFrame:\n    \"\"\"\n    Perform Sentiment Analysis using finBERT model. Create a dataframe from the results.\n    Parameters\n    ----------\n    headline : list[str]\n        list of article headlines\n    Returns\n    -------\n    pd.DataFrame",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "query_duplicates",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "peekOfCode": "def query_duplicates(return_df: bool = False) -> pd.DataFrame | None:\n    with DatabaseManager().get_connection() as conn:\n        # Select duplicates\n        duplicates_df: pd.DataFrame = conn.execute(\n            DB_UTILS['query_duplicates']\n        ).fetchdf()\n        duplicate_rows_count: int = duplicates_df.shape[0]\n        if duplicate_rows_count == 0:\n            logger.info('No duplicates found in database')\n            return None",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "deduplicate_db",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "peekOfCode": "def deduplicate_db() -> None:\n    duplicates_df: pd.DataFrame | None = query_duplicates(return_df=True)\n    if duplicates_df is None:\n        logger.info('No duplicates found to delete.')\n        return\n    duplicates_count: int = duplicates_df.shape[0]\n    if duplicates_count == 0:\n        logger.info('No duplicates found to delete.')\n        return\n    with DatabaseManager().get_connection() as conn:",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "cleanup_dir",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def cleanup_dir():\n    print(f'Cleaning up temporary directory: {tempdir_path}')\n    shutil.rmtree(tempdir_path)\natexit.register(cleanup_dir)\n# Fixture to create a temporary database for testing\n@pytest.fixture(scope='module')\ndef db_manager():\n    \"\"\"Provides a DatabaseManager instance with an in-memory database for tests.\"\"\"\n    test_db_path = f'{tempdir_path}/test.db'  # Use in-memory database\n    manager = DatabaseManager(db_path=test_db_path)",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "db_manager",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def db_manager():\n    \"\"\"Provides a DatabaseManager instance with an in-memory database for tests.\"\"\"\n    test_db_path = f'{tempdir_path}/test.db'  # Use in-memory database\n    manager = DatabaseManager(db_path=test_db_path)\n    yield manager\n# Test data\nmock_articles_no_sentiment = pd.DataFrame(\n    {\n        'ticker': ['AAPL', 'GOOG'],\n        'headline': ['Apple News', 'Google News'],",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_db_initialization",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_db_initialization(db_manager):\n    \"\"\"Test if the database and tables are created.\"\"\"\n    with db_manager.get_connection() as conn:\n        # Use DuckDB's way to list tables\n        tables_df = conn.execute('SHOW TABLES;').fetchdf()\n        table_names = tables_df['name'].tolist() if not tables_df.empty else []\n        assert 'article_data' in table_names\n        assert 'ticker_meta' in table_names\ndef test_insert_articles_no_sentiment(db_manager):\n    \"\"\"Test inserting articles without sentiment scores.\"\"\"",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_insert_articles_no_sentiment",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_insert_articles_no_sentiment(db_manager):\n    \"\"\"Test inserting articles without sentiment scores.\"\"\"\n    db_manager.insert_articles(mock_articles_no_sentiment, has_sentiment=False)\n    with db_manager.get_connection() as conn:\n        df = conn.execute(\n            'SELECT * FROM article_data WHERE compound_sentiment IS NULL'\n        ).fetchdf()\n        assert len(df) == 2\n        assert 'AAPL' in df['ticker'].values\n        assert (",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_insert_duplicate_articles",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_insert_duplicate_articles(db_manager):\n    \"\"\"Test inserting duplicate articles.\"\"\"\n    # Insert the same articles twice\n    db_manager.insert_articles(mock_articles_no_sentiment, has_sentiment=False)\n    db_manager.insert_articles(mock_articles_no_sentiment, has_sentiment=False)\n    with db_manager.get_connection() as conn:\n        df = conn.execute('SELECT * FROM article_data').fetchdf()\n        assert len(df) == 2  # Should still be 2 due to primary key constraint\n        assert df['ticker'].nunique() == 2  # Ensure unique tickers\ndef test_insert_articles_with_sentiment(db_manager):",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_insert_articles_with_sentiment",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_insert_articles_with_sentiment(db_manager):\n    \"\"\"Test inserting articles with sentiment scores.\"\"\"\n    db_manager.insert_articles(mock_articles_with_sentiment, has_sentiment=True)\n    with db_manager.get_connection() as conn:\n        # Fetch only the newly inserted articles with sentiment\n        df = conn.execute(\n            'SELECT * FROM article_data WHERE compound_sentiment IS NOT NULL'\n        ).fetchdf()\n        assert len(df) == 2\n        assert 'MSFT' in df['ticker'].values",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_insert_ticker_metadata",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_insert_ticker_metadata(db_manager):\n    \"\"\"Test inserting ticker metadata.\"\"\"\n    db_manager.insert_ticker_metadata(mock_ticker_meta)\n    with db_manager.get_connection() as conn:\n        df = conn.execute('SELECT * FROM ticker_meta').fetchdf()\n        assert len(df) == 2\n        assert 'AAPL' in df['ticker'].values\n        assert df[df['ticker'] == 'GOOG']['industry'].iloc[0] == 'Internet'\ndef test_get_articles(db_manager):\n    \"\"\"Test retrieving articles with various filters.\"\"\"",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_get_articles",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_get_articles(db_manager):\n    \"\"\"Test retrieving articles with various filters.\"\"\"\n    # Insert all test articles first\n    db_manager.insert_articles(mock_articles_no_sentiment, has_sentiment=False)\n    db_manager.insert_articles(mock_articles_with_sentiment, has_sentiment=True)\n    # Test get latest n=1 with sentiment (should be AMZN)\n    latest_with_sentiment = db_manager.get_articles(\n        n=1, latest=True, has_sentiment=True\n    )\n    assert len(latest_with_sentiment) == 1",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "test_get_ticker_metadata",
+        "kind": 2,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "def test_get_ticker_metadata(db_manager):\n    \"\"\"Test retrieving all ticker metadata.\"\"\"\n    # Ensure metadata is inserted first\n    db_manager.insert_ticker_metadata(mock_ticker_meta)\n    metadata_df = db_manager.get_ticker_metadata()\n    assert isinstance(metadata_df, pd.DataFrame)\n    assert len(metadata_df) == 2\n    assert 'ticker' in metadata_df.columns\n    assert 'companyName' in metadata_df.columns\n    assert 'AAPL' in metadata_df['ticker'].values",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "src_rel_path",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "src_rel_path = '../src'\nsrc_abs_path = os.path.abspath(src_rel_path)\nif src_abs_path not in sys.path:\n    sys.path.append(src_abs_path)\n    print(f\"Added '{src_abs_path}' to sys.path\")\nelse:\n    print(f\"'{src_abs_path}' is already in sys.path\")\nfrom database import DatabaseManager\ntempdir_path = tempfile.mkdtemp()\nprint(f'Temporary directory created at: {tempdir_path}')",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "src_abs_path",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "src_abs_path = os.path.abspath(src_rel_path)\nif src_abs_path not in sys.path:\n    sys.path.append(src_abs_path)\n    print(f\"Added '{src_abs_path}' to sys.path\")\nelse:\n    print(f\"'{src_abs_path}' is already in sys.path\")\nfrom database import DatabaseManager\ntempdir_path = tempfile.mkdtemp()\nprint(f'Temporary directory created at: {tempdir_path}')\ndef cleanup_dir():",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "tempdir_path",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "tempdir_path = tempfile.mkdtemp()\nprint(f'Temporary directory created at: {tempdir_path}')\ndef cleanup_dir():\n    print(f'Cleaning up temporary directory: {tempdir_path}')\n    shutil.rmtree(tempdir_path)\natexit.register(cleanup_dir)\n# Fixture to create a temporary database for testing\n@pytest.fixture(scope='module')\ndef db_manager():\n    \"\"\"Provides a DatabaseManager instance with an in-memory database for tests.\"\"\"",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "mock_articles_no_sentiment",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "mock_articles_no_sentiment = pd.DataFrame(\n    {\n        'ticker': ['AAPL', 'GOOG'],\n        'headline': ['Apple News', 'Google News'],\n        'date_posted': ['2023-01-01', '2023-01-02'],\n        'source': ['SourceA', 'SourceB'],\n        'article_link': ['link1', 'link2'],\n    }\n)\nmock_articles_with_sentiment = pd.DataFrame(",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "mock_articles_with_sentiment",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "mock_articles_with_sentiment = pd.DataFrame(\n    {\n        'ticker': ['MSFT', 'AMZN'],\n        'headline': ['Microsoft News', 'Amazon News'],\n        'date_posted': ['2023-01-03', '2023-01-04'],\n        'source': ['SourceC', 'SourceD'],\n        'article_link': ['link3', 'link4'],\n        'negative_sentiment': [0.1, 0.2],\n        'positive_sentiment': [0.7, 0.6],\n        'neutral_sentiment': [0.2, 0.2],",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    },
+    {
+        "label": "mock_ticker_meta",
+        "kind": 5,
+        "importPath": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "description": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "peekOfCode": "mock_ticker_meta = [\n    ['AAPL', 'Tech', 'Electronics', 2.5e12, 'Apple Inc.'],\n    ['GOOG', 'Tech', 'Internet', 1.8e12, 'Alphabet Inc.'],\n]\ndef test_db_initialization(db_manager):\n    \"\"\"Test if the database and tables are created.\"\"\"\n    with db_manager.get_connection() as conn:\n        # Use DuckDB's way to list tables\n        tables_df = conn.execute('SHOW TABLES;').fetchdf()\n        table_names = tables_df['name'].tolist() if not tables_df.empty else []",
+        "detail": "Nifty-500-Live-Sentiment-Analysis-main.tests.test_database",
+        "documentation": {}
+    }
+]
