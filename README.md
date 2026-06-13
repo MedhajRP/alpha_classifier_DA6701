@@ -23,7 +23,7 @@ The joined per-stock daily feature table (26 columns) ends up in `data_assignmen
 
 ## 3. Pipeline
 
-The work is split across two notebooks.
+The work is split across two notebooks. They are:
 
 **`Dataset_collection.ipynb`** handles all ingestion: pulling OHLCV from yfinance, pulling RBI yields and FX, parsing the Perplexity fundamentals, attaching sector benchmarks, and merging everything onto a daily index per stock.
 
